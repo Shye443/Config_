@@ -1,7 +1,7 @@
 {
   "show": true,
   "titulo": "Hola, tienes un aviso",
-  "imagen": "",
+  "imagen": "https://flutter.dev/assets/development.w600.f0505c9f51b204835023941118353d44.webp",
   "contenido": "Hola, este es un aviso remoto usando GitHub.",
   "link": ""
 }
