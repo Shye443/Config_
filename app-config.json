@@ -1,0 +1,35 @@
+
+{
+  "app": {
+    "name": "ArmKeoz",
+    "version": "1.0.0"
+  },
+
+  "news": {
+    "show": false,
+    "titulo": "Hola, tenemos un aviso",
+    "imagen": "https://example.com/imagen.jpg",
+    "contenido": "Este es el contenido del aviso.",
+    "link": "https://example.com/see-more"
+  },
+
+  "maintenance": {
+    "enabled": false,
+    "force": true,
+    "title": "Estamos en mantenimiento",
+    "message": "La aplicación está en mantenimiento. Es posible que encuentres algunos errores. Intenta nuevamente más tarde."
+  },
+
+  "update": {
+    "enabled": true,
+    "version_actual": "1.2.0",
+    "title": "Nueva actualización 1.2.0",
+    "changelog": [
+      "Mejoras de rendimiento.",
+      "Corrección de errores.",
+      "Optimización del reproductor."
+    ],
+    "force": false,
+    "download_link": "https://example.com/my_app_1_2.apk"
+  }
+}
