@@ -1,8 +1,8 @@
 
 {
   "app": {
-    "name": "ArmKeoz",
-    "version": "1.0.0"
+    "name": "CineFlow",
+    "version": "1.6.1"
   },
 
   "news": {
@@ -22,8 +22,8 @@
 
   "update": {
     "enabled": true,
-    "version_actual": "1.2.0",
-    "title": "Nueva actualización 1.2.0",
+    "version_actual": "1.6.1",
+    "title": "Nueva actualización 1.6.1",
     "changelog": [
       "Mejoras de rendimiento.",
       "Corrección de errores.",
