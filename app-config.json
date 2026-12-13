@@ -6,7 +6,7 @@
   },
 
   "news": {
-    "show": false,
+    "show": true,
     "titulo": "Hola, tenemos un aviso",
     "imagen": "https://example.com/imagen.jpg",
     "contenido": "Este es el contenido del aviso.",
