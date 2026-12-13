@@ -15,7 +15,7 @@
 
   "maintenance": {
     "enabled": true,
-    "force": true,
+    "force": false,
     "title": "Estamos en mantenimiento",
     "message": "La aplicación está en mantenimiento. Es posible que encuentres algunos errores. Intenta nuevamente más tarde."
   },
