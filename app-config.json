@@ -1,7 +1,7 @@
 {
   "app": {
     "name": "CineFlow",
-    "version": "1.6.3"
+    "version": "1.6.4"
   },
   "news": {
     "show": false,
@@ -18,14 +18,14 @@
   },
   "update": {
     "enabled": true,
-    "version_actual": "1.6.3",
-    "title": "Nueva actualización 1.6.3",
+    "version_actual": "1.6.4",
+    "title": "Nueva actualización 1.6.4",
     "changelog": [
       "Nueva sección de ajustes.",
       "Mejoras visuales en la aplicación.",
       "Corrección de errores y mayor estabilidad."
     ],
     "force": false,
-    "download_link": "https://example.com/cineflow_1_6_3.apk"
+    "download_link": "https://example.com/cineflow_1_6_4.apk"
   }
 }
