@@ -1,35 +1,31 @@
-
 {
   "app": {
     "name": "CineFlow",
-    "version": "1.6.1"
+    "version": "1.6.3"
   },
-
   "news": {
     "show": false,
     "titulo": "Hola, tenemos un aviso",
-    "imagen": "https://www.themoviedb.org/assets/v4/logos/v2/blue_square_2-d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b.svg",
+    "imagen": "https://example.com/imagen.jpg",
     "contenido": "Este es el contenido del aviso.",
     "link": "https://example.com/see-more"
   },
-
   "maintenance": {
     "enabled": false,
     "force": true,
     "title": "Estamos en mantenimiento",
     "message": "La aplicación está en mantenimiento. Es posible que encuentres algunos errores. Intenta nuevamente más tarde."
   },
-
   "update": {
     "enabled": true,
-    "version_actual": "1.6.1",
-    "title": "Nueva actualización 1.6.1",
+    "version_actual": "1.6.3",
+    "title": "Nueva actualización 1.6.3",
     "changelog": [
-      "Mejoras de rendimiento.",
-      "Corrección de errores.",
-      "Optimización del reproductor."
+      "Nueva sección de ajustes.",
+      "Mejoras visuales en la aplicación.",
+      "Corrección de errores y mayor estabilidad."
     ],
     "force": false,
-    "download_link": "https://example.com/my_app_1_2.apk"
+    "download_link": "https://example.com/cineflow_1_6_3.apk"
   }
 }
