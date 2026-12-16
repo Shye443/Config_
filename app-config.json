@@ -1,7 +1,7 @@
 {
   "app": {
     "name": "CineFlow",
-    "version": "1.6.4"
+    "version": "1.6.3"
   },
   "news": {
     "show": false,
@@ -18,8 +18,8 @@
   },
   "update": {
     "enabled": true,
-    "version_actual": "1.6.4",
-    "title": "Nueva actualización 1.6.4",
+    "version_actual": "1.6.3",
+    "title": "Nueva actualización 1.6.3",
     "changelog": [
       "Nueva sección de ajustes.",
       "Mejoras visuales en la aplicación.",
